@@ -1,0 +1,34 @@
+{
+  "model_name": "LiverFibrosisStagingModel",
+  "version": "1.0.0",
+  "description": "基于3D CNN的肝纤维化分期AI模型",
+  "author": "Tencent AI Team",
+  "submission_date": "2025-10-21",
+  "files_included": [
+    "model/mamba_unet.py",
+    "train.py", 
+    "test.py",
+    "data_preprocessing.py",
+    "visualization.py",
+    "requirements.txt",
+    "model_validation.py",
+    "model_validation_report.txt"
+  ],
+  "dependencies": [
+    "torch>=2.0.0",
+    "nibabel>=5.0.0", 
+    "scikit-learn>=1.3.0",
+    "scikit-image>=0.21.0",
+    "matplotlib>=3.7.0",
+    "numpy>=1.24.0"
+  ],
+  "model_architecture": {
+    "type": "3D CNN",
+    "input_shape": [1, 32, 64, 64],
+    "output_classes": 5,
+    "framework": "PyTorch"
+  },
+  "validation_status": "PASS",
+  "storage_location": "C:\\Users\\admin\\CodeBuddy\\20251019003923\\src",
+  "submission_status_code": 200
+}

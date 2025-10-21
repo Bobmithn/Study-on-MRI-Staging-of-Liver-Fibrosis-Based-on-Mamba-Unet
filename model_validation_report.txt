@@ -1,0 +1,26 @@
+
+肝纤维化分期模型验证报告
+==========================
+
+验证时间: 2025-10-21 11:09:14
+验证结果: PASS
+
+详细检查结果:
+-------------
+
+依赖项检查:
+- torch: OK
+- nibabel: OK
+- sklearn: OK
+- skimage: OK
+- matplotlib: OK
+- numpy: OK
+
+文件检查:
+- mamba_unet: OK
+- train: OK
+- test: OK
+- data_preprocessing: OK
+- visualization: OK
+
+模型架构: OK
